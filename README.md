@@ -113,6 +113,7 @@ results/              Final result reported by "lvs"
 spice/                SPICE netlist reading and writing
     equals_spacing/   Spaces around "=" in properties and parameters
     include_scope/    Files read with .include are part of the including file
+    positional_placeholder/  SPICE instance of a cell with a verilog placeholder
     source_instance_names/  Instance names of V, I, and E sources
     top_level_instances/  Instances outside of any subcircuit
     unresolved_expression/  Unresolved expressions reported as such

@@ -1,0 +1,15 @@
+* Expected connections of top.v
+.subckt sub A B C Y
+R1 A B 1k
+R2 B C 2k
+R3 C Y 3k
+.ends
+
+.subckt mid P Q R S
+X1 P Q R S sub
+.ends
+
+.subckt top a b c y p q r s
+X1 a b c y sub
+X2 p q r s mid
+.ends

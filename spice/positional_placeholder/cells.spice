@@ -1,0 +1,11 @@
+* Cells instanced by top.v.  "mid" has an instance of "sub" before "sub"
+* is defined, so its pins are connected in the order of the definition.
+.subckt mid P Q R S
+X1 P Q R S sub
+.ends
+
+.subckt sub A B C Y
+R1 A B 1k
+R2 B C 2k
+R3 C Y 3k
+.ends
