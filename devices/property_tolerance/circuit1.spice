@@ -1,0 +1,10 @@
+* Property tolerance checks:  circuit 1
+.subckt top a b c d e f g
+Xint a b unit_int w=1
+Xzero b c unit_zero w=1
+Xneg c d unit_neg w=-1
+Xratio d e unit_ratio w=1
+Xzpar1 e f unit_zpar w=0
+Xzpar2 e f unit_zpar w=0
+Xznz f g unit_znz w=0
+.ends top

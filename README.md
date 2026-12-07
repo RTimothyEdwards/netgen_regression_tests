@@ -94,6 +94,8 @@ blackbox/             Cells compared as black boxes
 devices/              Device and instance matching
     derived_properties/ Derived area/perimeter values and per-instance state
     pinless_cells/    Merged cells that have no pins
+    property_sort/    Series/parallel devices matched within tolerance in any order
+    property_tolerance/  Integer tolerances, negative values, reported differences
 params/               SPICE parameters
     elaborate_expressions/  Defaults and local parameters that are expressions
     elaborate_flatten/  "flatten class" applies to copies of a subcircuit
