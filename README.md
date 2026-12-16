@@ -113,6 +113,7 @@ results/              Final result reported by "lvs"
     net_mismatch_message/  A net mismatch is reported as such
     pin_mismatch_message/  A pin-only mismatch is reported as such
 spice/                SPICE netlist reading and writing
+    cdl_model_names/  Model names written as "$[model]" in CDL netlists
     equals_spacing/   Spaces around "=" in properties and parameters
     include_scope/    Files read with .include are part of the including file
     positional_placeholder/  SPICE instance of a cell with a verilog placeholder

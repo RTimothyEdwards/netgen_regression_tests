@@ -1,0 +1,6 @@
+* CDL model names, after the value
+.subckt top a b c
+R1 a b 10 $[rpoly]
+C1 b c 1p $[cmetal]
+L1 a c 1n $[lspiral]
+.ends top

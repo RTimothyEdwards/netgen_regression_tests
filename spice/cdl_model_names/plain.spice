@@ -1,0 +1,6 @@
+* Model names given directly
+.subckt top a b c
+R1 a b rpoly 10
+C1 b c cmetal 1p
+L1 a c lspiral 1n
+.ends top

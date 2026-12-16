@@ -1,0 +1,6 @@
+* CDL model names, overriding a model name given earlier in the line
+.subckt top a b c
+R1 a b r1 10 $[rpoly]
+C1 b c c1 1p $[cmetal]
+L1 a c l1 1n $[lspiral]
+.ends top
