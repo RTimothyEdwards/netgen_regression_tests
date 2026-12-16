@@ -1,0 +1,7 @@
+* 10 and 20 in series, in parallel with 7
+.subckt top a b
+R1 a n rm 10
+R2 n b rm 20
+R3 a b rm 7
+C1 a b cm 1p
+.ends top

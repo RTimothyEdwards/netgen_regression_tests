@@ -1,0 +1,10 @@
+* Same as layout.spice, except for the bulk connection of M1, M2, and M3
+.subckt top a b c d e
+Ma a b c b nmos W=1 L=1
+Mc d b c c pmos W=1 L=1 M=10
+Ra a n1 rm 10
+Rb n1 n2 rm 10
+Rc n2 d rm 20
+Md e b c c nmos W=1 L=1 M=2
+Me e b c b nmos W=1 L=1
+.ends top

@@ -1,0 +1,21 @@
+* Groups of devices in series and parallel
+.subckt top a b c
+R1 a n1 rm 3
+R2 n1 b rm 5
+R3 a b rm 4
+X1 b n2 unit l=3 w=1
+X2 n2 c unit l=5 w=1
+X3 n2 c unit l=4 w=1
+X4 b c unit l=4 w=1
+X5 b n3 unit l=6 w=1
+X6 n3 c unit l=7 w=1
+* Two networks that are the same except for the values
+R4 a x1 rm 10
+R5 x1 y1 rm 20
+R6 a y1 rm 7
+C1 y1 c cm 1p
+R7 a x2 rm 10
+R8 x2 y2 rm 30
+R9 a y2 rm 7
+C2 y2 c cm 1p
+.ends top

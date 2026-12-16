@@ -94,6 +94,8 @@ blackbox/             Cells compared as black boxes
 devices/              Device and instance matching
     derived_properties/ Derived area/perimeter values and per-instance state
     first_parameter/  First parameter after the nodes or value is not lost
+    merge_groups/     Combining groups of devices in series and parallel
+    merged_names/     Names of merged devices are kept and reported
     pinless_cells/    Merged cells that have no pins
     property_sort/    Series/parallel devices matched within tolerance in any order
     property_tolerance/  Integer tolerances, negative values, reported differences

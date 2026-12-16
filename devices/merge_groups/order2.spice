@@ -1,0 +1,20 @@
+* Same circuit as order1.spice, in a different order
+.subckt top a b c
+C1 y1 c cm 1p
+R9 a y1 rm 7
+R8 x1 y1 rm 10
+R7 a x1 rm 30
+C2 y2 c cm 1p
+R6 a y2 rm 7
+R5 x2 y2 rm 10
+R4 a x2 rm 20
+X6 b n3 unit l=7 w=1
+X4 b c unit l=4 w=1
+X5 n3 c unit l=6 w=1
+X3 b n2 unit l=4 w=1
+X2 b n2 unit l=5 w=1
+X1 n2 c unit l=3 w=1
+R3 a b rm 4
+R2 a n1 rm 5
+R1 n1 b rm 3
+.ends top

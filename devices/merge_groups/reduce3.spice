@@ -1,0 +1,6 @@
+* Incorrect value (the total resistance is within 1%)
+.subckt top a b
+R1 a b rm 31
+R3 a b rm 7
+C1 a b cm 1p
+.ends top

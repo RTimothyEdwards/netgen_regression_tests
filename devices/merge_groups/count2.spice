@@ -1,0 +1,5 @@
+* Three devices given with M=3
+.subckt top a b c
+X1 a b c unit l=0.300 w=1 M=3
+X4 a b c unit l=0.900 w=1
+.ends top

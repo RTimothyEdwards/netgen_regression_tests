@@ -1,0 +1,9 @@
+.subckt top a b c d e
+Ma a b c c nmos W=1 L=1 M=2
+Mb a b c c nmos W=3 L=1
+Mc d b c c pmos W=1 L=1 M=9
+Ra a n1 rm 10
+Rb n1 n2 rm 10
+Rc n2 d rm 30
+Md e b c c nmos W=1 L=1 M=3
+.ends top

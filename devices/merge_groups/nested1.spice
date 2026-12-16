@@ -1,0 +1,13 @@
+* Parallel groups of devices in series
+.subckt top a b
+X2 a b unit l=0.302 w=1
+R3 a n2_0 rm 0.3
+R4 n2_0 n2_1 rm 0.304
+R5 n2_1 b rm 0.3
+X6 a n3_0 unit l=0.4 w=2 M=2
+X7 n3_0 n3_1 unit l=0.302 w=2
+X8 n3_1 b unit l=0.3 w=2
+X9 a n4_0 unit l=0.305 w=2
+X10 n4_0 b unit l=0.302 w=1.005
+X99 a b other x=1
+.ends top

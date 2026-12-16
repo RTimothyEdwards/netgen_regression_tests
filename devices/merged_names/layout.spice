@@ -1,0 +1,29 @@
+* Devices drawn as separate fingers
+.subckt sub a b c
+M1 a b c c nmos W=1 L=1
+M2 a b c c nmos W=1 L=1
+.ends sub
+
+.subckt top a b c d e
+* Two are the same, and the third has a different width
+M1 a b c c nmos W=1 L=1
+M2 a b c c nmos W=1 L=1
+M3 a b c c nmos W=2 L=1
+* All the same, but there is one too many
+M10 d b c c pmos W=1 L=1
+M9 d b c c pmos W=1 L=1
+M8 d b c c pmos W=1 L=1
+M7 d b c c pmos W=1 L=1
+M6 d b c c pmos W=1 L=1
+M15 d b c c pmos W=1 L=1
+M14 d b c c pmos W=1 L=1
+M13 d b c c pmos W=1 L=1
+M12 d b c c pmos W=1 L=1
+M11 d b c c pmos W=1 L=1
+* In series
+R1 a n1 rm 10
+R2 n1 n2 rm 10
+R3 n2 d rm 20
+* Flattened, because the schematic does not have this cell
+X1 e b c sub
+.ends top

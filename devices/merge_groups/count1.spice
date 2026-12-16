@@ -1,0 +1,7 @@
+* Neighboring lengths are within tolerance, but not the first and last
+.subckt top a b c
+X1 a b c unit l=0.300 w=1
+X2 a b c unit l=0.302 w=1
+X3 a b c unit l=0.304 w=1
+X4 a b c unit l=0.900 w=1
+.ends top

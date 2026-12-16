@@ -1,0 +1,7 @@
+* 4 and 3 in series, in parallel with 5
+.subckt top a b
+R3 a b rm 5
+R1 a n rm 4
+R2 n b rm 3
+C1 a b cm 1p
+.ends top

@@ -1,0 +1,6 @@
+* 10 and 20 combined
+.subckt top a b
+R1 a b rm 30
+R3 a b rm 7
+C1 a b cm 1p
+.ends top
