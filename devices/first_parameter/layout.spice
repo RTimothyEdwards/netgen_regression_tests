@@ -1,0 +1,9 @@
+* Model name first, then the value and parameters
+.subckt top a b c d
+R1 a b rm 10 w=1 l=2
+R2 b c rm2 w=1 l=2
+C1 a c cm 1p w=1 l=2
+C2 b d cm2 1p M=2
+L1 a d lm 1n w=1 l=2
+T1 a b c d tm z0=50 td=1
+.ends top

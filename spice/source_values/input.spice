@@ -1,0 +1,15 @@
+* V, I, and E sources
+.subckt top a b c d
+V1 a b 1.8
+V2 b c foo=1 M=2
+V3 c d DC 1.8 AC 1
+I1 a b 1m
+I2 b c foo=1 M=2
+I3 c d DC 1m AC 1
+E1 a b c d 10
+E2 b c d a foo=1 M=2
+* Control nets that are not used earlier in the netlist
+E3 c d x y 10
+R1 x a rx 1
+R2 y a ry 1
+.ends top

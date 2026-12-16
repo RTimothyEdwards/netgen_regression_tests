@@ -1,0 +1,10 @@
+* CDL order:  Model name after the value and parameters
+.subckt top a b c d
+R1 a b 10 w=1 l=2 $[rm]
+R2 b c w=1 l=2 $[rm2]
+C1 a c 1p
++ w=1 l=2 $[cm]
+C2 b d 1p M=2 $[cm2]
+L1 a d 1n w=1 l=2 $[lm]
+T1 a b c d tm z0=50 td=1
+.ends top

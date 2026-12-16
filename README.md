@@ -93,6 +93,7 @@ blackbox/             Cells compared as black boxes
     placeholder_pins/ Pins of placeholder (undefined) devices are compared
 devices/              Device and instance matching
     derived_properties/ Derived area/perimeter values and per-instance state
+    first_parameter/  First parameter after the nodes or value is not lost
     pinless_cells/    Merged cells that have no pins
     property_sort/    Series/parallel devices matched within tolerance in any order
     property_tolerance/  Integer tolerances, negative values, reported differences
@@ -118,6 +119,7 @@ spice/                SPICE netlist reading and writing
     include_scope/    Files read with .include are part of the including file
     positional_placeholder/  SPICE instance of a cell with a verilog placeholder
     source_instance_names/  Instance names of V, I, and E sources
+    source_values/    Values and parameters of V, I, and E sources
     top_level_instances/  Instances outside of any subcircuit
     unresolved_expression/  Unresolved expressions reported as such
     write_spice/      Writing a netlist with "writenet spice"
